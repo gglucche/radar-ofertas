@@ -5677,9 +5677,17 @@
 {"id":5677,"oferta_id":46145,"motivo":"desconto","detalhe":"64% de desconto (de R$ 8.878,50)","prioridade":2,"preco":3175,"criado_em":"2026-11-30T19:05:25.542Z","enviado_em":"2026-11-30T19:05:25.549Z"}
 {"id":5678,"oferta_id":46149,"motivo":"desconto","detalhe":"71% de desconto (de R$ 114,89)","prioridade":2,"preco":32.92,"criado_em":"2026-11-30T19:05:25.543Z","enviado_em":"2026-11-30T19:05:25.549Z"}
 {"id":5679,"oferta_id":46154,"motivo":"desconto","detalhe":"64% de desconto (de R$ 8.878,50)","prioridade":2,"preco":3175,"criado_em":"2026-11-30T19:05:25.543Z","enviado_em":"2026-11-30T19:05:25.549Z"}
-{"id":5680,"oferta_id":46155,"motivo":"desconto","detalhe":"68% de desconto (de R$ 109,90)","prioridade":2,"preco":34.93,"criado_em":"2026-11-30T19:05:25.544Z","enviado_em":null}
-{"id":5681,"oferta_id":46164,"motivo":"desconto","detalhe":"77% de desconto (de R$ 412,90)","prioridade":2,"preco":94,"criado_em":"2026-11-30T19:05:25.544Z","enviado_em":null}
-{"id":5682,"oferta_id":46166,"motivo":"desconto","detalhe":"77% de desconto (de R$ 268,76)","prioridade":2,"preco":63,"criado_em":"2026-11-30T19:05:25.544Z","enviado_em":null}
-{"id":5683,"oferta_id":46168,"motivo":"desconto","detalhe":"60% de desconto (de R$ 449,99)","prioridade":2,"preco":179.99,"criado_em":"2026-11-30T19:05:25.545Z","enviado_em":null}
-{"id":5684,"oferta_id":46170,"motivo":"desconto","detalhe":"66% de desconto (de R$ 699,99)","prioridade":2,"preco":234.8,"criado_em":"2026-11-30T19:05:25.545Z","enviado_em":null}
-{"id":5685,"oferta_id":46175,"motivo":"desconto","detalhe":"61% de desconto (de R$ 799,99)","prioridade":2,"preco":313.15,"criado_em":"2026-11-30T19:05:25.546Z","enviado_em":null}
+{"id":5680,"oferta_id":46155,"motivo":"desconto","detalhe":"68% de desconto (de R$ 109,90)","prioridade":2,"preco":34.93,"criado_em":"2026-11-30T19:05:25.544Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5681,"oferta_id":46164,"motivo":"desconto","detalhe":"77% de desconto (de R$ 412,90)","prioridade":2,"preco":94,"criado_em":"2026-11-30T19:05:25.544Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5682,"oferta_id":46166,"motivo":"desconto","detalhe":"77% de desconto (de R$ 268,76)","prioridade":2,"preco":63,"criado_em":"2026-11-30T19:05:25.544Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5683,"oferta_id":46168,"motivo":"desconto","detalhe":"60% de desconto (de R$ 449,99)","prioridade":2,"preco":179.99,"criado_em":"2026-11-30T19:05:25.545Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5684,"oferta_id":46170,"motivo":"desconto","detalhe":"66% de desconto (de R$ 699,99)","prioridade":2,"preco":234.8,"criado_em":"2026-11-30T19:05:25.545Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5685,"oferta_id":46175,"motivo":"desconto","detalhe":"61% de desconto (de R$ 799,99)","prioridade":2,"preco":313.15,"criado_em":"2026-11-30T19:05:25.546Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5686,"oferta_id":46178,"motivo":"desconto","detalhe":"63% de desconto (de R$ 211,10)","prioridade":2,"preco":79,"criado_em":"2026-11-30T19:33:32.162Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5687,"oferta_id":46185,"motivo":"desconto","detalhe":"70% de desconto (de R$ 299,00)","prioridade":2,"preco":89.9,"criado_em":"2026-11-30T19:33:32.163Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5688,"oferta_id":46190,"motivo":"desconto","detalhe":"65% de desconto (de R$ 87,51)","prioridade":2,"preco":31,"criado_em":"2026-11-30T19:33:32.164Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5689,"oferta_id":46192,"motivo":"vigia:air fryer -forno","detalhe":"32% abaixo da mediana (R$ 288,82) de 296 ofertas","prioridade":3,"preco":196,"criado_em":"2026-11-30T19:33:32.164Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5690,"oferta_id":46205,"motivo":"desconto","detalhe":"64% de desconto (de R$ 750,00)","prioridade":2,"preco":270,"criado_em":"2026-11-30T19:33:32.164Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5691,"oferta_id":46212,"motivo":"desconto","detalhe":"70% de desconto (de R$ 269,90)","prioridade":2,"preco":80.91,"criado_em":"2026-11-30T19:33:32.165Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5692,"oferta_id":46217,"motivo":"vigia:air fryer -forno","detalhe":"53% abaixo da mediana (R$ 288,82) de 296 ofertas","prioridade":3,"preco":137,"criado_em":"2026-11-30T19:33:32.165Z","enviado_em":"2026-11-30T19:33:32.169Z"}
+{"id":5693,"oferta_id":46220,"motivo":"desconto","detalhe":"75% de desconto (de R$ 371,91)","prioridade":2,"preco":94,"criado_em":"2026-11-30T19:33:32.166Z","enviado_em":"2026-11-30T19:33:32.169Z"}
