@@ -1,6 +1,6 @@
 {
-"gerado_em": "2026-12-11T06:11:11.225Z",
-"estatisticas": {"ofertas":57599,"precos":54796,"alertas":7145,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-11T06:11:10.554Z"},
+"gerado_em": "2026-12-11T06:47:05.114Z",
+"estatisticas": {"ofertas":57599,"precos":54797,"alertas":7145,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-11T06:47:04.748Z"},
 "vigias": [{"id":null,"chave":"rtx 4070 -notebook -pc gamer","preco_max":3000},{"id":null,"chave":"ssd 2tb nvme","preco_max":600},{"id":null,"chave":"air fryer -forno","preco_max":null}],
 "alertas": [
   {"id":7145,"motivo":"desconto","detalhe":"63% de desconto (de R$ 62,99)","prioridade":2,"criado_em":"2026-12-11T06:11:11.217Z","enviado_em":"2026-12-11T06:11:11.220Z","fonte":"promobit","titulo":"Loção Hidratante Corporal Johnson's Baby Recém-Nascidos 200ml","preco":23,"preco_antigo":62.99,"desconto_pct":63,"loja":"Amazon","url":"https://www.promobit.com.br/oferta/locao-hidratante-corporal-johnsons-baby-recem-nascidos-200ml-3310865/","imagem":"https://www.promobit.com.br/860237743617969090711571619895.png"},
