@@ -1,6 +1,6 @@
 {
-"gerado_em": "2026-12-21T09:32:49.743Z",
-"estatisticas": {"ofertas":67299,"precos":64098,"alertas":8415,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-21T09:32:49.066Z"},
+"gerado_em": "2026-12-21T10:05:13.706Z",
+"estatisticas": {"ofertas":67299,"precos":64098,"alertas":8415,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-21T10:05:13.297Z"},
 "vigias": [{"id":null,"chave":"rtx 4070 -notebook -pc gamer","preco_max":3000},{"id":null,"chave":"ssd 2tb nvme","preco_max":600},{"id":null,"chave":"air fryer -forno","preco_max":null}],
 "alertas": [
   {"id":8415,"motivo":"desconto","detalhe":"61% de desconto (de R$ 459,90)","prioridade":2,"criado_em":"2026-12-21T09:32:49.733Z","enviado_em":"2026-12-21T09:32:49.736Z","fonte":"promobit","titulo":"Air Fryer Bella Cuccina 12L 2 Grelhas 1700W BCFR05","preco":179.1,"preco_antigo":459.9,"desconto_pct":61,"loja":"Mercado Livre","url":"https://www.promobit.com.br/oferta/air-fryer-bella-cuccina-12l-2-grelhas-1700w-bcfr05-3317659/","imagem":"https://www.promobit.com.br/737042527617970471971957539544.png"},
