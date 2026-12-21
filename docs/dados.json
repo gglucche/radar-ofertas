@@ -1,6 +1,6 @@
 {
-"gerado_em": "2026-12-21T08:07:55.897Z",
-"estatisticas": {"ofertas":67298,"precos":64097,"alertas":8413,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-21T08:07:55.010Z"},
+"gerado_em": "2026-12-21T08:35:35.664Z",
+"estatisticas": {"ofertas":67298,"precos":64097,"alertas":8413,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-21T08:35:35.339Z"},
 "vigias": [{"id":null,"chave":"rtx 4070 -notebook -pc gamer","preco_max":3000},{"id":null,"chave":"ssd 2tb nvme","preco_max":600},{"id":null,"chave":"air fryer -forno","preco_max":null}],
 "alertas": [
   {"id":8413,"motivo":"desconto","detalhe":"75% de desconto (de R$ 499,00)","prioridade":2,"criado_em":"2026-12-21T08:07:55.889Z","enviado_em":"2026-12-21T08:07:55.893Z","fonte":"promobit","titulo":"Panela de Pressão Vitrex Ceramic 4.2 L Cinza","preco":126.08,"preco_antigo":499,"desconto_pct":75,"loja":"Mercado Livre","url":"https://www.promobit.com.br/oferta/panela-de-pressao-vitrex-ceramic-42-l-cinza-3344586/","imagem":"https://www.promobit.com.br/400827321517978367205992536745.png"},
