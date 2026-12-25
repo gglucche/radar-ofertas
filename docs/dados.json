@@ -1,6 +1,6 @@
 {
-"gerado_em": "2026-12-25T06:40:08.075Z",
-"estatisticas": {"ofertas":70494,"precos":67067,"alertas":8730,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-25T06:40:07.593Z"},
+"gerado_em": "2026-12-25T07:05:36.418Z",
+"estatisticas": {"ofertas":70494,"precos":67067,"alertas":8730,"pendentes":0,"vigias":0,"ultima_atualizacao":"2026-12-25T07:05:35.819Z"},
 "vigias": [{"id":null,"chave":"rtx 4070 -notebook -pc gamer","preco_max":3000},{"id":null,"chave":"ssd 2tb nvme","preco_max":600},{"id":null,"chave":"air fryer -forno","preco_max":null}],
 "alertas": [
   {"id":8730,"motivo":"desconto","detalhe":"61% de desconto (de R$ 1.290,00)","prioridade":2,"criado_em":"2026-12-25T02:07:00.238Z","enviado_em":"2026-12-25T02:07:00.242Z","fonte":"promobit","titulo":"Moto Elétrica Infantil Motinha Triciclo Passeio Brinquedo Cor Branco","preco":498,"preco_antigo":1290,"desconto_pct":61,"loja":"Mercado Livre","url":"https://www.promobit.com.br/oferta/moto-eletrica-infantil-motinha-triciclo-passeio-brinquedo-cor-branco-3350348/","imagem":"https://www.promobit.com.br/947499991717979798811687703598.png"},
