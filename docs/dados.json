@@ -1,6 +1,6 @@
 {
-"gerado_em": "2027-01-01T03:06:30.099Z",
-"estatisticas": {"ofertas":73648,"precos":70093,"alertas":9058,"pendentes":0,"vigias":0,"ultima_atualizacao":"2027-01-01T03:06:29.308Z"},
+"gerado_em": "2027-01-01T03:35:37.332Z",
+"estatisticas": {"ofertas":73648,"precos":70093,"alertas":9058,"pendentes":0,"vigias":0,"ultima_atualizacao":"2027-01-01T03:35:36.870Z"},
 "vigias": [{"id":null,"chave":"rtx 4070 -notebook -pc gamer","preco_max":3000},{"id":null,"chave":"ssd 2tb nvme","preco_max":600},{"id":null,"chave":"air fryer -forno","preco_max":null}],
 "alertas": [
   {"id":9058,"motivo":"historico","detalhe":"caiu 66% (antes R$ 2.765,76)","prioridade":2,"criado_em":"2027-01-01T03:06:30.087Z","enviado_em":"2027-01-01T03:06:30.091Z","fonte":"kabum","titulo":"SSD 2tb Keepdata, M.2 2280, Pcie Gen3x4 Nvme, Leitura 2400mb/s, Gravação 1700mb/s - KDNV2T-J12","preco":950,"preco_antigo":null,"desconto_pct":null,"loja":"KaBuM! (marketplace)","url":"https://www.kabum.com.br/produto/484557/ssd-2tb-keepdata-m-2-2280-pcie-gen3x4-nvme-leitura-2400mb-s-gravacao-1700mb-s-kdnv2t-j12","imagem":"https://images.kabum.com.br/produtos/fotos/sync_mirakl/484557/xlarge/SSD-2tb-Keepdata-M-2-2280-Pcie-Gen3x4-Nvme-Leitura-2400mb-s-Grava-o-1700mb-s-KDNV2T-J12_1794836064.jpg"},
